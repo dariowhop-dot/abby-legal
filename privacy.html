@@ -2,7 +2,7 @@
 <!--
   DRAFT - needs legal review before launch
   File: privacy.html
-  Last updated: 8 November 2026
+  Last updated: 30 November 2026 (rewritten for the app without the AI scan: photo journal on the phone only, no third-party AI)
   Placeholders the operator must replace before launch (all shown in [square brackets] on the page):
    - [COMPANY LEGAL NAME]
    - [COMPANY ADDRESS]
@@ -15,7 +15,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Privacy Policy | Abby</title>
-<meta name="description" content="How Abby collects, uses and protects your data, including scan photos, AI processing, and your rights to export or delete everything.">
+<meta name="description" content="How Abby collects, uses and protects your data, why your journal photos and workout video never leave your phone, and your rights to export or delete everything.">
 <meta name="theme-color" content="#fbf6ee">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -83,20 +83,20 @@ footer.site small{display:block;margin-top:8px;font-size:12px;color:rgba(251,246
 <main id="main"><div class="wrap">
 <p class="eyebrow">Abby</p>
 <h1>Privacy Policy</h1>
-<p class="updated">Last updated: 8 November 2026</p>
+<p class="updated">Last updated: 30 November 2026</p>
 <p class="lede">What we collect, why we collect it, and the control you have over it. Written in plain English.</p>
 
 <div class="box" role="region" aria-labelledby="sum"><h2 id="sum">Summary</h2>
 <ul>
-<li>Abby is an iPhone app for women aged 18 and over, focused on the abs.</li>
-<li>Your scan photo is sent securely to our AI provider, Anthropic, to produce your result. Location and camera metadata are removed first, and the original is deleted right after analysis.</li>
-<li>We keep a copy of your photo only if you choose &ldquo;keep my photos to track progress&rdquo;. It is encrypted and private, and you can delete it at any time.</li>
+<li>Abby is an iPhone workout app for women aged 18 and over, covering abs, glutes, strength and cardio.</li>
+<li>Progress photos in your journal are saved only on your phone. They are never uploaded to us or to anyone else.</li>
 <li>Rep counting runs on your phone. Your workout video is never recorded or uploaded.</li>
-<li>No advertising, no tracking across other apps or sites, and we never sell your data. Your photos are never used to train AI.</li>
-<li>You can export your data or delete your whole account in the app: Profile &gt; Privacy.</li>
+<li>Abby does not send your data to any AI provider.</li>
+<li>No advertising, no tracking across other apps or sites, and we never sell your data.</li>
+<li>You can export your data or delete your whole account in the app: You &gt; Privacy centre.</li>
 </ul></div>
 <nav class="toc" aria-label="Contents"><strong>Contents</strong><ol>
-<li><a href="#who">Who we are</a></li><li><a href="#collect">What we collect and why</a></li><li><a href="#photos">Your photos</a></li><li><a href="#ai">AI processing</a></li><li><a href="#sharing">Who we share data with</a></li><li><a href="#transfers">International transfers</a></li><li><a href="#retention">How long we keep data</a></li><li><a href="#security">Security</a></li><li><a href="#rights">Your rights</a></li><li><a href="#children">Children</a></li><li><a href="#changes">Changes</a></li><li><a href="#contact">Contact</a></li></ol></nav>
+<li><a href="#who">Who we are</a></li><li><a href="#collect">What we collect and why</a></li><li><a href="#photos">Your photos and camera</a></li><li><a href="#sharing">Who we share data with</a></li><li><a href="#transfers">International transfers</a></li><li><a href="#retention">How long we keep data</a></li><li><a href="#security">Security</a></li><li><a href="#rights">Your rights</a></li><li><a href="#children">Children</a></li><li><a href="#changes">Changes</a></li><li><a href="#contact">Contact</a></li></ol></nav>
 
 <h2 id="who">1. Who we are</h2>
 <p>Abby (the iPhone app) and abby.fitness (our website) are provided by Dario Bek, based in the United Kingdom (&ldquo;Abby&rdquo;, &ldquo;we&rdquo;, &ldquo;us&rdquo;). We are the controller of the personal data described in this policy. You can reach our privacy team at <a href="mailto:privacy@abby.fitness">privacy@abby.fitness</a>.</p>
@@ -113,64 +113,52 @@ footer.site small{display:block;margin-top:8px;font-size:12px;color:rgba(251,246
 <tr><td>Date of birth</td><td>Confirm you are 18 or over (checked in onboarding and again on our server)</td><td>Legal obligation and legitimate interests (keeping the service adults-only)</td></tr>
 <tr><td>Height, weight, goals, training level, schedule</td><td>Personalise your plan and workouts. Weight is used only for personalisation and is never shown to you as a target</td><td>Contract</td></tr>
 <tr><td>Health limits you choose to tell us (for example injuries, recent abdominal surgery, postpartum status)</td><td>Adjust or restrict exercises so your plan is suitable. Providing this is optional</td><td>Your explicit consent (special-category data)</td></tr>
-<tr><td>Scan photo</td><td>AI ab scan: core type, focus area and, if you unlock it, the full breakdown, Abby Score and plan</td><td>Your explicit consent (the photo may reveal health-related information)</td></tr>
-<tr><td>Scan results and scores</td><td>Show your results, build your plan, track change over time</td><td>Contract; explicit consent where the results relate to health</td></tr>
-<tr><td>Progress photos (only if you opt in)</td><td>Side-by-side progress views</td><td>Your explicit consent</td></tr>
-<tr><td>Workout logs (reps, sets, time)</td><td>Show progress, streaks and milestones, adapt your plan</td><td>Contract</td></tr>
+<tr><td>Workout logs (reps, sets, time, form scores)</td><td>Show progress, streaks and milestones, adapt your plan</td><td>Contract</td></tr>
 <tr><td>Device push token</td><td>Deliver reminder notifications you have allowed</td><td>Consent (you can switch notifications off in iPhone Settings)</td></tr>
-<tr><td>Purchase status</td><td>Know whether you have an active subscription or a guest scan so we can unlock the right features. We do not receive your card details; Apple handles payment</td><td>Contract; legal obligation for billing records</td></tr>
+<tr><td>Purchase status</td><td>Know whether you have an active subscription so we can unlock the right features. We do not receive your card details; Apple handles payment</td><td>Contract; legal obligation for billing records</td></tr>
 <tr><td>Support messages</td><td>Answer your questions and keep a record of the conversation</td><td>Legitimate interests (helping our users); contract</td></tr>
 <tr><td>Anonymous usage analytics (only if you opt in)</td><td>Understand which features are used so we can improve the app. No photos, health answers or name are included</td><td>Your consent</td></tr>
 </tbody></table></div>
 <p>If you are in a region where these legal bases do not apply, we process the same data for the same purposes under the laws that apply to you.</p>
 <p>We do not use advertising, we do not track you across other apps or websites, we do not sell your personal data, and we never use your data for ads.</p>
-<h3>Rep counting uses your camera, on your phone</h3>
-<p>When you choose automatic rep counting, pose detection runs on your phone. Your workout video is never recorded, stored or uploaded. Only the resulting counts (reps, sets, time) are saved to your workout log.</p>
-
-<h2 id="photos">3. Your photos</h2>
+<h2 id="photos">3. Your photos and camera</h2>
 <ul>
-<li><strong>Scan photo.</strong> You take one front photo of your midsection. It is sent securely to our AI provider to produce your result.</li>
-<li><strong>Metadata removed.</strong> EXIF and location metadata are stripped from the photo.</li>
-<li><strong>Original deleted.</strong> The original photo is deleted right after analysis.</li>
-<li><strong>Kept only if you choose.</strong> A re-encoded copy is stored only if you choose &ldquo;keep my photos to track progress&rdquo;. It is encrypted, private, and only you can view it.</li>
-<li><strong>You are in control.</strong> You can delete any scan or photo at any time in the app. Stored photos are removed after 365 days at most.</li>
-<li><strong>Never used to train AI.</strong> Your photos are not used to train AI models, ours or anyone else&rsquo;s.</li>
+<li><strong>Photo journal stays on your phone.</strong> Progress photos you take or choose for your journal are saved only on your iPhone. They are never uploaded to us, never sent to any other company and never used to train AI. We cannot see them.</li>
+<li><strong>You are in control.</strong> You can delete a single photo, or all journal photos at once in You &gt; Privacy centre. Deleting your account or the app also removes them from your phone.</li>
+<li><strong>Rep counting runs on your phone.</strong> When you use automatic rep counting, pose detection runs on your iPhone. Your workout video is never recorded, stored or uploaded. Only the results (reps, sets, time and form scores) are saved to your workout log.</li>
+<li><strong>No face recognition.</strong> Abby does not identify you from your face or body. The optional app lock uses Face ID, which is handled entirely by iOS; we never receive your Face ID data.</li>
+<li><strong>No microphone.</strong> Abby does not record audio.</li>
 </ul>
 
-<h2 id="ai">4. AI processing</h2>
-<p>To analyse your scan photo we use Claude, a vision model made by Anthropic. Your photo (with metadata removed) is sent to Anthropic over an encrypted connection for the sole purpose of producing your result, and the result is returned to us. Anthropic acts as our service provider for this purpose.</p>
-<p>The result is visual guidance generated by an AI. It is not a medical assessment, not a diagnosis, and not a measurement of body composition or health. AI output can be imperfect, and you can rescan or contact us if something looks off. We do not use your scan to make decisions that have legal or similarly significant effects on you.</p>
-
-<h2 id="sharing">5. Who we share data with</h2>
+<h2 id="sharing">4. Who we share data with</h2>
 <p>We share data only with service providers who help us run Abby, and only what each one needs. They may use it only to provide their service to us.</p>
 <div class="tw"><table>
 <thead><tr><th scope="col">Provider</th><th scope="col">What they do</th></tr></thead>
 <tbody>
-<tr><td>Anthropic</td><td>AI analysis of scan photos</td></tr>
 <tr><td>Apple and RevenueCat</td><td>Subscriptions and in-app purchases, and confirming your purchase status</td></tr>
 <tr><td>Resend</td><td>Sending the confirmation email when you join the waitlist on abby.fitness (website only, not the app)</td></tr>
-<tr><td>Supabase</td><td>Cloud hosting, database and encrypted object storage</td></tr>
+<tr><td>Supabase</td><td>Cloud hosting and database</td></tr>
 <tr><td>Expo</td><td>Delivering push notifications</td></tr>
 <tr><td>PostHog</td><td>Optional anonymous analytics, only if you opt in</td></tr>
 </tbody></table></div>
 <p>We may also disclose information if the law requires it, to protect people&rsquo;s safety or our rights, or as part of a business transfer (in which case this policy would continue to protect your data or we would tell you first). We do not sell your personal data and we do not share it for advertising.</p>
 
-<h2 id="transfers">6. International transfers</h2>
+<h2 id="transfers">5. International transfers</h2>
 <p>Some of our providers are located in, or process data in, countries other than your own, which may have different data protection rules. Where we transfer personal data internationally, we do so using safeguards recognised by applicable law, such as the UK International Data Transfer Addendum or the EU Standard Contractual Clauses, or an adequacy decision where one exists. Our main hosting location is Frankfurt, Germany (EU). You can contact us at <a href="mailto:privacy@abby.fitness">privacy@abby.fitness</a> for more information about these safeguards.</p>
 
-<h2 id="retention">7. How long we keep data</h2>
+<h2 id="retention">6. How long we keep data</h2>
 <ul>
-<li><strong>Account data</strong> (profile, scan results, workout logs): until you delete your account.</li>
-<li><strong>Photos:</strong> the scan original is deleted right after analysis. Photos you chose to keep are removed when you delete them, when you delete your account, or after 365 days at most.</li>
+<li><strong>Account data</strong> (profile, plan, workout logs): until you delete your account.</li>
+<li><strong>Journal photos:</strong> we never hold them. They stay on your phone until you delete them, delete your account or delete the app.</li>
 <li><strong>Backups:</strong> deleted data is purged from backups within 30 days of deletion.</li>
 <li><strong>Billing records:</strong> kept for as long as the law requires. These are held by Apple and our payment tools, and we keep only what we need to show your purchase status.</li>
 <li><strong>Support messages:</strong> kept while we help you and for a reasonable period afterwards, or until you ask us to delete them, unless we must keep them by law.</li>
 </ul>
 
-<h2 id="security">8. Security</h2>
-<p>We protect your data with encryption in transit. Sensitive fields (such as your health answers and weight) are encrypted at rest, and stored photos are encrypted and private to your account. Access to personal data is limited to what is needed to run the service. No system is completely secure, so we cannot promise absolute security, but we work to keep your information safe and will tell you and the relevant authorities about a data breach where the law requires it.</p>
+<h2 id="security">7. Security</h2>
+<p>We protect your data with encryption in transit. Sensitive fields (such as your health answers and weight) are encrypted at rest. Access to personal data is limited to what is needed to run the service. No system is completely secure, so we cannot promise absolute security, but we work to keep your information safe and will tell you and the relevant authorities about a data breach where the law requires it.</p>
 
-<h2 id="rights">9. Your rights and how to use them</h2>
+<h2 id="rights">8. Your rights and how to use them</h2>
 <p>Depending on where you live (for example under the UK GDPR, the EU GDPR, or California&rsquo;s CCPA/CPRA), you may have the right to:</p>
 <ul>
 <li>access your data and receive a copy (export);</li>
@@ -182,23 +170,23 @@ footer.site small{display:block;margin-top:8px;font-size:12px;color:rgba(251,246
 </ul>
 <h3>How to do it</h3>
 <ul>
-<li><strong>Export your data:</strong> in the app, go to Profile &gt; Privacy.</li>
+<li><strong>Export your data:</strong> in the app, go to You &gt; Privacy centre &gt; Download data.</li>
 <li><strong>Correct your details:</strong> edit your profile in the app, or email us.</li>
-<li><strong>Withdraw a consent:</strong> in the app under Profile &gt; Privacy (for example analytics, keeping photos), or by email.</li>
-<li><strong>Delete a scan or photo:</strong> in the app, on the scan or photo itself.</li>
-<li><strong>Delete your whole account and all photos:</strong> Profile &gt; Privacy &gt; Delete account.</li>
+<li><strong>Withdraw a consent:</strong> in the app under You &gt; Privacy centre (for example analytics or the use of your health answers), or by email.</li>
+<li><strong>Delete a journal photo:</strong> in the journal, on the photo itself, or all at once in You &gt; Privacy centre.</li>
+<li><strong>Delete your whole account:</strong> You &gt; Privacy centre &gt; Delete account.</li>
 <li><strong>Anything else:</strong> email <a href="mailto:privacy@abby.fitness">privacy@abby.fitness</a>. We will reply within one month, or tell you if we need longer as the law allows. We may need to confirm it is you first.</li>
 </ul>
 <p><strong>Deleting your account does not cancel your subscription.</strong> Cancel it in iPhone Settings &gt; Apple ID &gt; Subscriptions. See our <a href="terms.html">Terms of Use</a> and <a href="support.html">Support</a> page.</p>
 <p>If you are unhappy with how we handle your data, please talk to us first, and you also have the right to complain to your data protection regulator (for example the Information Commissioner&rsquo;s Office in the UK, or your local EU supervisory authority). California residents: we do not sell or share personal information as those terms are defined under the CCPA.</p>
 
-<h2 id="children">10. Children</h2>
+<h2 id="children">9. Children</h2>
 <p>Abby is for adults aged 18 and over only. We check your date of birth in onboarding and again on our server. We do not knowingly collect data from anyone under 18. If you think someone under 18 has an account, please email <a href="mailto:privacy@abby.fitness">privacy@abby.fitness</a> and we will delete it.</p>
 
-<h2 id="changes">11. Changes to this policy</h2>
+<h2 id="changes">10. Changes to this policy</h2>
 <p>We may update this policy from time to time. We will change the &ldquo;Last updated&rdquo; date above, and if a change is significant we will tell you in the app or by email. Where the law requires your consent for a new use of your data, we will ask for it.</p>
 
-<h2 id="contact">12. Contact</h2>
+<h2 id="contact">11. Contact</h2>
 <p>Dario Bek<br>United Kingdom<br>Privacy: <a href="mailto:privacy@abby.fitness">privacy@abby.fitness</a><br>General help: <a href="mailto:support@abby.fitness">support@abby.fitness</a></p>
 
 </div></main>
